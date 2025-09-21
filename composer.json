@@ -12,15 +12,15 @@
     },
     "authors": [
         {
-            "name": "Eko Kurniawan Khannedy",
-            "email": "echo.khannedy@gmail.com"
+            "name": "Dony Yuli Handoko",
+            "email": "officialdonyyulihandoko@gmail.com"
         }
     ],
     "require-dev": {
         "phpunit/phpunit": "^10"
     },
     "require": {
-        "php": "^8.3",
+        "php": "^8.2",
         "monolog/monolog": "^3.5",
         "nyholm/psr7": "^1.8",
         "nyholm/psr7-server": "^1.1",
